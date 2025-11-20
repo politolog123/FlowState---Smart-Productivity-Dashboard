@@ -1,0 +1,7 @@
+{
+  "name": "FlowState - Smart Productivity Dashboard",
+  "description": "A comprehensive productivity dashboard featuring AI-enhanced task management, animated habits, and focus timers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
